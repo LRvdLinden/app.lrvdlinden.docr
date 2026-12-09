@@ -148,7 +148,9 @@ struct DocumentListContent: View {
     }
 
     private var list: some View {
-        List(selection: $selection) {
+        // Alleen een selectie-binding in de selecteermodus; anders opent een tik het document niet
+        // maar selecteert hij de rij.
+        List(selection: editMode.isEditing ? $selection : nil) {
             if !allTags.isEmpty || filter != .all {
                 filterChips
                     .listRowInsets(EdgeInsets(top: 4, leading: 0, bottom: 4, trailing: 0))
