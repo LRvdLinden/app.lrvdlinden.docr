@@ -1,0 +1,1 @@
+documentscanner,ocr,tekstherkenning,bonnetje,factuur,handtekening,ondertekenen,scannen,word,papier

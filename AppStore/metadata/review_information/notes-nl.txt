@@ -1,0 +1,36 @@
+WAT DE APP DOET
+Docr is een gratis documentscanner en PDF-app voor iPhone en iPad. Hij scant papier naar doorzoekbare PDF’s met VisionKit en tekstherkenning op het toestel (Vision), en laat de gebruiker ondertekenen, annoteren, zwart maken, ordenen en exporteren. Geen account, geen reclame, geen in-app aankopen.
+
+ZO TEST JE HET
+1. Bij de eerste start: korte splash en drie welkomstschermen; tik op Aan de slag.
+2. Tik op de blauwe ronde scanknop rechtsonder voor de documentcamera. Scan een pagina en tik op Bewaar. (Op een simulator zonder camera biedt Docr aan om foto’s te kiezen.)
+3. In het nakijkscherm: filters onderaan, Uitsnijden, Draai en Details (naam, soort, map, kwaliteit). Tik op Bewaar. De tekst wordt op het toestel herkend en het document opent.
+4. Houd de scanknop vast voor andere soorten: Bon, ID-kaart (voor- en achterkant op één A4), Visitekaartje (daarna opent het scherm voor een nieuw contact), Whiteboard, Boek, Foto’s importeren en Bestanden importeren.
+5. In een document: het potloodicoon opent Tekenen en aantekeningen, Ondertekenen, Tekst toevoegen (tik op de pagina om te plaatsen), Geselecteerde tekst markeren, Zwart maken, Pagina’s, Gescande pagina’s toevoegen en Tekst herkennen (OCR). Het deelicoon exporteert als PDF (met compressie en geschatte grootte), JPG, TXT, Word of PowerPoint. Het •••-menu heeft Toon tekst, Voorlezen, Wijzig naam, Naar map verplaatsen, Tags, Herinnering, Beveiligen met wachtwoord en Verwijder.
+6. Tab Documenten: zoekveld (titels, herkende tekst en tags), filterchips, sorteren, veegacties, Selecteer (samenvoegen, verplaatsen, verwijderen).
+7. Tab Mappen: map maken met kleur en icoon.
+8. Tab Instellingen: standaarden voor scannen, Workflows, Vergrendelen met Face ID, Weergave, links naar privacy, support, wat is nieuw en doneren, en de kaart "Meer apps van de ontwikkelaar".
+
+REGIO EN DATA
+Werkt overal en heeft geen internet nodig voor scannen of tekstherkenning. Geen server van de ontwikkelaar; documenten staan op het toestel en synchroniseren via de privé-iCloud-database van de gebruiker. De app is vertaald in 10 talen.
+
+TOESTEMMINGEN
+- Camera: bij de eerste scan, alleen om te scannen.
+- Face ID: alleen als de gebruiker de app-vergrendeling aanzet.
+- Meldingen: alleen bij een herinnering op een document (lokaal, geen pushserver).
+- Contacten: het systeemscherm voor een nieuw contact bij een visitekaartje.
+Wordt een toestemming geweigerd, dan blijft de rest van de app werken.
+
+ACCOUNT
+Geen login nodig.
+
+IN-APP AANKOPEN / RECLAME
+Geen in-app aankopen, abonnementen of reclame. In Instellingen staat een optionele donatielink naar de website van de ontwikkelaar.
+
+OVERIG
+- Met de share-extensie stuur je PDF’s en afbeeldingen vanuit andere apps naar Docr; ze worden geïmporteerd bij de volgende keer openen.
+- Een beoordelingsvraag (requestReview) verschijnt hooguit eens per week, op z’n vroegst 4 uur na het eerste gebruik, nooit tijdens de welkomstschermen of als de app vergrendeld is.
+- De kaart "Meer apps van de ontwikkelaar" in Instellingen opent lrvdlinden.app.
+
+WAT IS NIEUW
+Eerste versie.

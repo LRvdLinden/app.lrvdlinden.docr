@@ -1,0 +1,39 @@
+Docr maakt van papier een doorzoekbare PDF. Scan documenten, bonnen, ID-kaarten, visitekaartjes, whiteboards en boeken, en vind later elk woord terug. Alles wat andere scanner-apps als betaalde extra aanbieden, zit in Docr gewoon in: gratis, zonder account en zonder reclame.
+
+SCANNEN
+• Automatische randdetectie en rechtzetten
+• Zes filters: origineel, auto, grijstinten, zwart-wit, whiteboard en foto
+• Kreukels en schaduwen verminderen
+• Uitsnede en draaien achteraf aanpassen
+• ID-kaart: voor- en achterkant samen op één A4
+• Visitekaartje direct als contact bewaren
+• Foto’s en PDF’s importeren, ook vanuit andere apps via de deelknop
+
+TEKST
+• Tekstherkenning (OCR) op je toestel, ook in het Nederlands
+• Doorzoekbare PDF’s en zoeken in al je scans
+• Tekst kopiëren en laten voorlezen
+• Slimme bestandsnaam op basis van de eerste regel of de datum
+
+PDF BEWERKEN
+• Ondertekenen met een bewaarde handtekening
+• Tekst typen op formulieren
+• Markeren en tekenen met je vinger of Apple Pencil
+• Zwart maken: de tekst eronder wordt echt verwijderd
+• Pagina’s draaien, ordenen, splitsen en samenvoegen
+• Scans toevoegen aan een bestaand document
+
+ORDENEN EN DELEN
+• Mappen met kleur en icoon, tags en favorieten
+• Herinneringen, bijvoorbeeld voor een verlopen ID-kaart of garantie
+• Exporteren als PDF, JPG, tekst, Word of PowerPoint
+• Vooraf zien hoe groot de PDF wordt, met drie compressieniveaus
+• Workflows: met één tik naar een vast mailadres, een map of Bestanden
+
+PRIVACY
+• Geen account, geen reclame en geen trackers
+• Tekstherkenning gebeurt op je toestel
+• Synchroniseren via je eigen iCloud tussen iPhone en iPad
+• App vergrendelen met Face ID en PDF’s beveiligen met een wachtwoord
+
+Docr is gemaakt door LRvdLinden. Meer apps van de ontwikkelaar vind je op lrvdlinden.app.

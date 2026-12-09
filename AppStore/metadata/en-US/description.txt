@@ -1,0 +1,39 @@
+Docr turns paper into a searchable PDF. Scan documents, receipts, ID cards, business cards, whiteboards and books, and find every word again later. Everything other scanner apps sell as a paid extra is simply included in Docr: free, with no account and no ads.
+
+SCANNING
+• Automatic edge detection and straightening
+• Six filters: original, auto, grayscale, black & white, whiteboard and photo
+• Reduce creases and shadows
+• Adjust crop and rotation afterwards
+• ID card: front and back together on one A4 page
+• Save a business card straight to Contacts
+• Import photos and PDFs, also from other apps via the share sheet
+
+TEXT
+• Text recognition (OCR) on your device, in many languages
+• Searchable PDFs and search across all your scans
+• Copy text and have it read aloud
+• Smart file names from the first line or the date
+
+PDF EDITING
+• Sign with a saved signature
+• Type on forms
+• Highlight and draw with your finger or Apple Pencil
+• Redact: the text underneath is really removed
+• Rotate, reorder, split and merge pages
+• Add scans to an existing document
+
+ORGANISE AND SHARE
+• Folders with colour and icon, tags and favourites
+• Reminders, for example for an expiring ID card or warranty
+• Export as PDF, JPG, text, Word or PowerPoint
+• See the PDF size before sharing, with three compression levels
+• Workflows: one tap to a fixed email address, a folder or Files
+
+PRIVACY
+• No account, no ads and no trackers
+• Text recognition happens on your device
+• Sync between iPhone and iPad through your own iCloud
+• Lock the app with Face ID and protect PDFs with a password
+
+Docr is available in English, Dutch, German, French, Spanish, Italian, Swedish, Norwegian, Danish and Polish. Made by LRvdLinden; more apps by the developer at lrvdlinden.app.

@@ -1,0 +1,1 @@
+De eerste versie van Docr: scannen, tekstherkenning, ondertekenen, zwart maken, exporteren en synchroniseren via iCloud. Alles gratis.

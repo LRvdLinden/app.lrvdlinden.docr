@@ -1,0 +1,36 @@
+WHAT THE APP DOES
+Docr is a free document scanner and PDF app for iPhone and iPad. It scans paper into searchable PDFs using VisionKit and on-device text recognition (Vision), and lets the user sign, annotate, redact, organise and export documents. No account, no ads, no in-app purchases.
+
+HOW TO TEST
+1. First launch shows a short splash and three welcome screens; tap Get started.
+2. Tap the blue round scan button at the bottom right to open the document camera. Scan any page and tap Save. (On a simulator without a camera, Docr offers to choose photos instead.)
+3. In the review screen, try the filters at the bottom (Original, Auto, Grayscale, Black & white, Whiteboard, Photo), Crop, Rotate and Details (name, type, folder, quality). Tap Save. Text is recognised on the device and the document opens.
+4. Hold the scan button for other kinds: Receipt, ID card (front and back combined on one A4 page), Business card (afterwards the new-contact screen opens), Whiteboard, Book, Import photos and Import files.
+5. In a document: the pencil icon opens Draw and annotate, Sign, Add text (tap on the page to place it), Highlight selected text, Black out, Pages (reorder, rotate, delete, new document from selection), Add scanned pages and Recognize text (OCR). The share icon opens export as PDF (with compression and estimated size), JPG, TXT, Word (DOCX) or PowerPoint (PPTX). The ••• menu has Show text, Read aloud, Rename, Move to folder, Tags, Reminder, Protect with password and Delete.
+6. Documents tab: search field (searches titles, recognised text and tags), filter chips, sort menu, swipe actions, Select (merge, move, delete).
+7. Folders tab: create a folder with colour and icon.
+8. Settings tab: scanning defaults, Workflows (e.g. email to a fixed address after scanning), Lock with Face ID, Appearance, links to privacy, support, What's new and donation, and a "More apps from the developer" card.
+
+REGION AND DATA
+The app works worldwide and needs no internet connection for scanning or text recognition. There is no server of the developer; documents are stored on the device and synced via the user's private iCloud database (CloudKit). The app is localised in 10 languages.
+
+PERMISSIONS
+- Camera: asked when the first scan starts, used only for scanning.
+- Face ID: only when the user turns on the app lock in Settings.
+- Notifications: only when the user sets a reminder on a document (local notifications, no push server).
+- Contacts: the system new-contact screen when saving a scanned business card.
+If a permission is declined, the rest of the app keeps working.
+
+ACCOUNT
+No login required.
+
+IN-APP PURCHASES / ADS
+The app contains no in-app purchases, subscriptions or ads. Settings contains an optional link to a donation page on the developer's website.
+
+OTHER
+- A share extension lets users send PDFs and images from other apps to Docr; they are imported the next time Docr opens.
+- A review prompt (requestReview) appears at most once a week, at the earliest 4 hours after first use, never during onboarding or while the app is locked.
+- The "More apps from the developer" card in Settings opens lrvdlinden.app.
+
+WHAT'S NEW
+First release.

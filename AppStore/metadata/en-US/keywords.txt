@@ -1,0 +1,1 @@
+document,ocr,text recognition,receipt,invoice,signature,sign,word,paperless,camera,redact,contract

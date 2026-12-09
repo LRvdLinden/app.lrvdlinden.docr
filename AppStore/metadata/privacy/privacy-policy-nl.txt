@@ -1,0 +1,25 @@
+Privacyverklaring Docr
+
+Docr verzamelt geen gegevens. Je documenten blijven op je iPhone of iPad en in je eigen iCloud.
+
+Wat Docr niet doet
+- Docr heeft geen account en vraagt geen naam, e-mailadres of telefoonnummer.
+- Docr stuurt je scans, tekst of handtekeningen niet naar een server van de ontwikkelaar.
+- Docr bevat geen reclame, geen analysediensten en geen trackers.
+
+Waar je documenten staan
+Je scans, de herkende tekst, mappen, tags en workflows worden op je toestel bewaard. Staat iCloud aan, dan synchroniseert Docr ze via je eigen iCloud-account tussen je iPhone en iPad. Die gegevens staan in je privé-iCloud-database bij Apple; de ontwikkelaar kan er niet bij. Handtekeningen blijven alleen op het toestel waarop je ze maakte.
+
+Tekstherkenning
+Docr herkent tekst met de tekstherkenning van iOS, op je toestel zelf.
+
+Toestemmingen
+- Camera: om documenten te scannen.
+- Face ID: om de app te vergrendelen als je dat aanzet. Docr krijgt geen gezichtsgegevens.
+- Meldingen: alleen voor herinneringen die je zelf zet.
+- Contacten: alleen als je een visitekaartje als contact bewaart.
+
+Delen en verwijderen
+Bij delen bepaal jij waar een document naartoe gaat. Verwijder je een document, dan verdwijnt het ook van je andere apparaten met dezelfde iCloud.
+
+Volledige versie: https://docr.lrvdlinden.app/privacy/

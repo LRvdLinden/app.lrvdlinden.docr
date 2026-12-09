@@ -1,0 +1,25 @@
+Docr privacy policy
+
+Docr collects no data. Your documents stay on your iPhone or iPad and in your own iCloud.
+
+What Docr does not do
+- Docr has no account and does not ask for a name, email address or phone number.
+- Docr does not send your scans, text or signatures to a server of the developer.
+- Docr contains no ads, no analytics and no trackers.
+
+Where your documents are stored
+Your scans, recognised text, folders, tags and workflows are stored on your device. If iCloud is on, Docr syncs them between your iPhone and iPad through your own iCloud account, in your private iCloud database at Apple; the developer cannot access it. Signatures stay only on the device where you made them.
+
+Text recognition
+Docr recognises text with the text recognition built into iOS, on your device.
+
+Permissions
+- Camera: to scan documents.
+- Face ID: to lock the app if you turn that on. Docr receives no face data.
+- Notifications: only for reminders you set yourself.
+- Contacts: only when you save a business card as a contact.
+
+Sharing and deleting
+When sharing, you decide where a document goes. If you delete a document, it also disappears from your other devices with the same iCloud.
+
+Full version: https://docr.lrvdlinden.app/en/privacy/
